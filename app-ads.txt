@@ -1,4 +1,2 @@
-# Color Rain — app-ads.txt
-# Replace the line below with the exact line from AdMob (AdMob > Settings > app-ads.txt),
-# remove the leading "#", and save. It looks like this, with your own publisher ID:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-6978928770258003, DIRECT, f08c47fec0942fa0
+ 
